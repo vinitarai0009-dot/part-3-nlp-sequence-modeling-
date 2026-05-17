@@ -1,0 +1,6 @@
+Index | True Label Code | Predicted Probability
+0     | 1               | 0.5315
+1     | 0               | 0.5312
+2     | 1               | 0.5319
+3     | 1               | 0.5316
+4     | 1               | 0.5315
